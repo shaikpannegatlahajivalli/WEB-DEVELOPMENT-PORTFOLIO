@@ -1,0 +1,89 @@
+*body{
+    margin: 12px;
+    padding: 12px;
+    font-family: Arial, sans-serif;
+    border: 3pxsolid #ccc;
+    border-radius: 8px;
+    border: 6px solid green;
+
+    
+}
+.box{
+    border: 1px solid #ccc;
+    padding: 12px;
+    margin: 12px;
+    border-radius: 8px;
+    background-color: black;
+    color:blue
+}
+.box1{
+    text-align: end;
+    color: white;
+    gap:2px;
+}
+.box2{
+    
+    color: white;
+}
+.box4{
+    border: 1px solid #ccc;
+    padding: 12px;
+    margin: 12px;
+    border-radius: 8px;
+    background: linear-gradient(to right, #0F172A, #2563EB);
+
+}
+.box3{
+    color: lightblue;
+}
+.box5{
+     color: white;
+     background-color: black;
+    }
+.box6{
+    
+     border: 1px solid #ccc;
+    padding: 12px;
+    margin: 12px;
+    border-radius: 8px;
+    background: linear-gradient(to right, #0F172A, #2563EB);
+}
+.box7{
+    text-align: center;
+    color: white;
+}
+.box8{
+    background: linear-gradient(to right, #292524, #D97706);
+}
+.box9{
+    background: linear-gradient(to right, #0F172A, gray);
+padding:40px;
+margin: 10px;
+border-radius: 10px;
+border:25px;
+color: white;
+}
+.box10{
+    text-align: center;
+}
+.box11{
+     border: 1px solid #ccc;
+    padding: 12px;
+    margin: 12px;
+    border-radius: 8px;
+    background: linear-gradient(to right, #0F172A, #2563EB);
+}
+.box12{
+      border: 1px solid #ccc;
+    padding: 12px;
+    margin: 12px;
+    border-radius: 8px;
+    background: linear-gradient(to right, #0F172A, #2563EB);
+}
+.box13{
+    border: 1px solid #ccc;
+    padding: 12px;
+    margin: 12px;
+    border-radius: 8px;
+    background: linear-gradient(to right, #0F172A, #2563EB);
+}
